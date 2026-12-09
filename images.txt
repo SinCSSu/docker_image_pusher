@@ -3,3 +3,4 @@ node:22-alpine
 eclipse-temurin:17-jdk
 eclipse-temurin:17-jre
 ghcr.io/sincssu/sinjav:master
+ghcr.io/sincssu/moviepilot_modify-v3t:beta
